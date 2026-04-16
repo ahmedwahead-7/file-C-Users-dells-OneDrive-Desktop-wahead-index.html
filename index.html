@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Scholarly Architect</title>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#002b59",
+                        secondary: "#006a6a",
+                        background: "#faf9fe",
+                    },
+                    fontFamily: {
+                        headline: ["Manrope"],
+                        body: ["Inter"],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-background font-body text-gray-900">
+
+    <!-- HEADER -->
+    <header class="w-full sticky top-0 bg-white shadow-sm z-50">
+        <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+
+            <div class="text-xl font-bold text-primary">
+                The Scholarly Architect
+            </div>
+
+            <nav class="hidden md:flex gap-8 font-semibold">
+                <a href="index.html">Home</a>
+                <a href="courses.html">My Courses</a>
+                <a href="add.html">Add Course</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+
+            <button class="px-6 py-2 rounded-full bg-primary text-white">
+                Sign In
+            </button>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="px-8 py-24 max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+
+        <div>
+            <span class="text-sm font-bold uppercase text-secondary">The Digital Curator</span>
+
+            <h1 class="text-5xl font-extrabold mt-6 text-primary leading-tight">
+                Organize your knowledge with <span class="text-secondary">precision.</span>
+            </h1>
+
+            <p class="mt-6 text-gray-600 text-lg">
+                Transform your training experience into a clean professional workspace.
+            </p>
+
+            <div class="mt-8 flex gap-4">
+                <a href="add.html" class="px-6 py-3 bg-primary text-white rounded-full">
+                    Add Course
+                </a>
+
+                <a href="courses.html" class="px-6 py-3 border rounded-full">
+                    My Courses
+                </a>
+            </div>
+        </div>
+
+        <div>
+            <img class="rounded-xl shadow-lg" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" alt="">
+        </div>
+
+    </section>
+
+    <!-- FEATURES -->
+    <section class="px-8 py-20 bg-gray-50">
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-6">
+
+            <div class="bg-white p-6 rounded-xl shadow">
+                <h3 class="font-bold">Progress Tracking</h3>
+                <p class="text-gray-600 mt-2">Track your learning efficiently.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow">
+                <h3 class="font-bold">Secure Storage</h3>
+                <p class="text-gray-600 mt-2">Save all your courses safely.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow">
+                <h3 class="font-bold">Notes System</h3>
+                <p class="text-gray-600 mt-2">Write and organize your notes.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center p-8 bg-white mt-10">
+        © 2026 Scholarly Architect
+    </footer>
+
+</body>
+
+</html>

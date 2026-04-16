@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Scholarly Architect</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#002b59",
+                        secondary: "#006a6a",
+                        background: "#faf9fe",
+                    },
+                    fontFamily: {
+                        headline: ["Manrope"],
+                        body: ["Inter"],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: Inter, sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-gray-900">
+
+    <!-- HEADER (موحد مع باقي الموقع) -->
+    <header class="w-full sticky top-0 bg-white shadow-sm z-50">
+        <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+
+            <div class="text-xl font-bold text-primary">
+                The Scholarly Architect
+            </div>
+
+            <nav class="hidden md:flex gap-8 font-semibold">
+                <a href="index.html">Home</a>
+                <a href="courses.html">My Courses</a>
+                <a href="add.html">Add Course</a>
+                <a href="contact.html" class="text-secondary">Contact</a>
+            </nav>
+
+            <button class="px-6 py-2 rounded-full bg-primary text-white">
+                Sign In
+            </button>
+
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="max-w-7xl mx-auto px-8 py-20 grid lg:grid-cols-12 gap-12">
+
+        <!-- LEFT SIDE -->
+        <div class="lg:col-span-5">
+
+            <h1 class="text-5xl font-extrabold text-primary font-headline leading-tight">
+                Contact Us
+            </h1>
+
+            <p class="text-gray-600 mt-6">
+                Have questions about organizing your academic workflow?
+                We are here to help you.
+            </p>
+
+            <!-- INFO -->
+            <div class="mt-10 space-y-6">
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center">
+                        📧
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold uppercase text-gray-400">Email</p>
+                        <p class="font-semibold">curator@scholarlyarchitect.com</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center">
+                        📍
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold uppercase text-gray-400">Address</p>
+                        <p class="font-semibold">Knowledge District, NY</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center">
+                        ⏰
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold uppercase text-gray-400">Hours</p>
+                        <p class="font-semibold">Mon - Fri: 9AM - 6PM</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FORM -->
+        <div class="lg:col-span-7">
+
+            <div class="bg-white p-10 rounded-xl shadow-lg">
+
+                <form class="space-y-6">
+
+                    <div class="grid md:grid-cols-2 gap-6">
+
+                        <input class="border p-3 rounded w-full" placeholder="First Name" />
+                        <input class="border p-3 rounded w-full" placeholder="Last Name" />
+
+                    </div>
+
+                    <input class="border p-3 rounded w-full" placeholder="Email" />
+
+                    <select class="border p-3 rounded w-full">
+                        <option>Technical Support</option>
+                        <option>Billing</option>
+                        <option>Feature Request</option>
+                    </select>
+
+                    <textarea class="border p-3 rounded w-full h-40" placeholder="Your Message"></textarea>
+
+                    <button class="w-full bg-primary text-white py-3 rounded-full font-bold">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- QUICK HELP -->
+    <section class="max-w-7xl mx-auto px-8 pb-20">
+
+        <h2 class="text-2xl font-bold text-primary mb-8 text-center">
+            Need a quicker answer?
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-6">
+
+            <div class="bg-white p-6 rounded-xl shadow text-center">
+                <h3 class="font-bold">Docs</h3>
+                <p class="text-gray-500 mt-2">Explore documentation</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow text-center">
+                <h3 class="font-bold">Community</h3>
+                <p class="text-gray-500 mt-2">Join discussions</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow text-center">
+                <h3 class="font-bold">AI Help</h3>
+                <p class="text-gray-500 mt-2">Instant support</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center p-8 bg-white border-t">
+        © 2026 Scholarly Architect
+    </footer>
+
+</body>
+
+</html>
